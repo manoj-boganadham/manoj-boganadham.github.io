@@ -1,0 +1,19 @@
+title: Manoj Boganadham
+email: mboganadham@gmail.com
+description: >- # this means to ignore newlines until "baseurl:"
+  Engineering Associate at Goldman Sachs | BTech CSE from NIT Warangal
+baseurl: "" # the subpath of your site, e.g. /blog
+url: "" # the base hostname & protocol for your site, e.g. http://example.com
+github_username: Manoj-Boganadham
+linkedin_username: manoj-boganadham
+
+# Build settings
+theme: minima
+plugins:
+  - jekyll-feed
+
+# Custom vars
+role: Engineering Associate (SDE 2)
+company: Goldman Sachs
+location: Hyderabad, India
+phone: "+91 85199976710"
